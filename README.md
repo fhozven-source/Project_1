@@ -6,9 +6,9 @@ This repository contains the analysis code, basin boundary shapefiles, software 
 
 ## Repository Contents
 
-* `Final_Figures.ipynb` — Main Jupyter notebook containing all analysis and plotting code used to generate Figures 1–3, supplemental figures, and summary tables.
-* `Colorado_Shapefiles/` — U.S. Geological Survey Watershed Boundary Dataset shapefiles for the Colorado River Basin (Hydrologic Regions 14 and 15).
-* `environment.yml` — Conda environment specification listing the Python packages used in this study (`xarray`, `NumPy`, `SciPy`, `GeoPandas`, `regionmask`, `Shapely`, `Cartopy`, `Matplotlib`, and `seaborn`).
+* `Final_Figures.ipynb`: Main Jupyter notebook containing all analysis and plotting code used to generate Figures 1–3, supplemental figures, and summary tables.
+* `Colorado_Shapefiles/`: U.S. Geological Survey Watershed Boundary Dataset shapefiles for the Colorado River Basin (Hydrologic Regions 14 and 15).
+* `environment.yml`: Conda environment specification listing the Python packages used in this study (`xarray`, `NumPy`, `SciPy`, `GeoPandas`, `regionmask`, `Shapely`, `Cartopy`, `Matplotlib`, and `seaborn`).
 
 ## Data Sources
 
