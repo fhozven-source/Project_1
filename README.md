@@ -1,6 +1,6 @@
 # Comparing Stationary and Non-Stationary Soil Moisture Conditions for Future Drought Monitoring in the Colorado River Basin
 
-This contains the analysis code used to reproduce all figures and tables for the submitted Geophysical Research Letters journal:
+This contains the analysis code used to reproduce all figures and tables for the submitted Geophysical Research Letters paper:
 
 Hozven, F., Persad, G., Stevenson, S., Pfleger, C., & Touma, D. (2026). Comparing Stationary and Non-Stationary Soil Moisture Conditions for Future Drought Monitoring in the Colorado River Basin. 
 
