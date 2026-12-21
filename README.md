@@ -17,7 +17,7 @@ This repository does not store raw climate model and reanalysis files due to the
 2. **ERA5-Land Monthly Averaged Reanalysis** — Surface soil moisture used for model validation.  
    Available at the Copernicus Climate Change Service (C3S) Climate Data Store: https://doi.org/10.24381/cds.68d2bb30 (Copernicus Climate Change Service, 2019; Muñoz-Sabater et al., 2021).  
    *Contains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains.*
-3. **Colorado River Basin Boundaries** — Included in `Colorado_Shapefiles/` and originally sourced from the USGS Watershed Boundary Dataset via The National Map: https://hydro.nationalmap.gov/arcgis/rest/services/wbd/MapServer (U.S. Geological Survey, 2022).
+3. **Colorado River Basin Boundaries** — Originally sourced from the USGS Watershed Boundary Dataset via The National Map: https://hydro.nationalmap.gov/arcgis/rest/services/wbd/MapServer (U.S. Geological Survey, 2022).
 
 ## How to Reproduce
 
