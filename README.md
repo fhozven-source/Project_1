@@ -7,11 +7,10 @@ Hozven, F., Persad, G., Stevenson, S., Pfleger, C., & Touma, D. (2026). Compari
 ## Repository Contents
 
 * `Final_Figures.ipynb`: Main Jupyter notebook containing all analysis and plotting code used to generate Figures 1–3, supplemental figures, and summary tables.
-* `Colorado_Shapefiles/`: U.S. Geological Survey Watershed Boundary Dataset shapefiles for the Colorado River Basin (Hydrologic Regions 14 and 15).
 
 ## Data Sources
 
-Raw climate model and reanalysis files are not stored in this repository due to their size. They can be downloaded from their official repositories:
+This repository does not store raw climate model and reanalysis files due to their size. They can be downloaded from their official repositories:
 
 1. **CESM2 Large Ensemble (CESM2-LE)** — Top-10-cm volumetric surface soil moisture (first 50 members under historical and SSP3-7.0 forcings; 1850–2100).  
    Available at the NSF NCAR Geoscience Data Exchange: https://doi.org/10.26024/kgmp-c556 (Danabasoglu et al., 2020; Rodgers et al., 2021).
